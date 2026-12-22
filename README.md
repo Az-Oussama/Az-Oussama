@@ -1,138 +1,122 @@
-# 👋 Hey, I'm Oussama Aznag
+\<!-- =============== HEADER =============== -->
 
-<div align="center">
+\<div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:1D4ED8,100:06B6D4&height=200&section=header&text=Oussama%20Aznag&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Future%20Game%20Developer&descAlignY=60&animation=fadeIn" />
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=230&color=0:050816,40:312E81,100:06B6D4&text=OUSSAMA%20AZNAG&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%7C%20GAMING%20ENTHUSIAST&descAlignY=60&descSize=15&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=230\&color=0:050816,40:312E81,100:06B6D4\&text=OUSSAMA%20AZNAG\&fontSize=52\&fontColor=FFFFFF\&fontAlignY=38\&desc=FULL-STACK%20DEVELOPER%20%7C%20GAMING%20ENTHUSIAST\&descAlignY=60\&descSize=15\&animation=fadeIn)"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Junior+Full-Stack+Developer;Aspiring+Game+Developer;Building+Creative+Projects;Turning+Ideas+Into+Reality+%F0%9F%9A%80" />
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2500&pause=900&color=22D3EE&center=true&vCenter=true&width=700&lines=console.log(%22Hello+World!%22);Junior+Full-Stack+Developer;Aspiring+Game+Developer;Building+the+Future+One+Line+at+a+Time](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=700\&size=21\&duration=2500\&pause=900\&color=22D3EE\&center=true\&vCenter=true\&width=700\&lines=console.log\(%22Hello+World!%22\);Junior+Full-Stack+Developer;Aspiring+Game+Developer;Building+the+Future+One+Line+at+a+Time)" />
 
-<br/>
+\<br/>
 
-<a href="https://github.com/AzOussama">
-<img src="https://img.shields.io/badge/GitHub-AzOussama-0f172a?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+\<img src="[https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-06B6D4?style=for-the-badge&labelColor=050816](https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-06B6D4?style=for-the-badge\&labelColor=050816)"/> \<img src="[https://komarev.com/ghpvc/?username=AzOussama&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=AzOussama\&style=for-the-badge\&color=7C3AED\&label=PROFILE+VIEWS)"/>
 
-<img src="https://komarev.com/ghpvc/?username=AzOussama&style=for-the-badge&color=0e75b6&label=PROFILE+VIEWS" />
-
-</div>
+\</div>
 
 ---
 
-## 🧑‍💻 About Me
+## `01 // WHO AM I`
 
-Hello! I'm **Oussama Aznag**, a Digital Development student passionate about software engineering, web technologies, and video games.
+I'm **Oussama Aznag**, a Digital Development student with a passion for software engineering, web development, and gaming.
 
-- 💻 Interested in Full-Stack Web Development.
-- 🎮 Passionate about Gaming and Game Development.
-- 🧠 Always learning new technologies and improving my skills.
-- 🚀 Enjoy building practical and creative applications.
-- 🌍 My ambition is to become part of the Gaming Industry.
+```javascript
+const oussama = {
+    role: "Junior Full-Stack Developer",
+    passion: ["Web Development", "Gaming", "Technology"],
+    currentlyLearning: ["React", "Laravel", "Python"],
+    dream: "Become a Game Developer",
+    mindset: "Learn. Build. Improve. Repeat."
+};
+```
 
-> "Code is not just about building applications. It's about creating experiences."
-
----
-
-## 🛠️ Tech Stack
-
-### 🎨 Frontend Development
-
-<div align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap&theme=dark" />
-</div>
-
-### ⚙️ Backend Development
-
-<div align="left">
-<img src="https://skillicons.dev/icons?i=php,laravel,python&theme=dark" />
-</div>
-
-### 🗄️ Database & Tools
-
-<div align="left">
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,postman&theme=dark" />
-</div>
+I enjoy transforming ideas into functional applications and exploring the technologies behind interactive digital experiences.
 
 ---
 
-## 🚀 Featured Projects
+## `02 // TECH ARSENAL`
 
-<table>
-<tr>
-<td width="50%">
+**Frontend**
 
-### 🏨 OAH Hotel
+\<p> \<img src="[https://skillicons.dev/icons?i=html,css,js,react,bootstrap&theme=dark](https://skillicons.dev/icons?i=html,css,js,react,bootstrap\&theme=dark)"/> \</p>
 
-Hotel Management System.
+**Backend**
 
-**Technologies:**
-React · Laravel · MySQL
+\<p> \<img src="[https://skillicons.dev/icons?i=php,laravel,python&theme=dark](https://skillicons.dev/icons?i=php,laravel,python\&theme=dark)"/> \</p>
 
-</td>
-<td width="50%">
+**Database & Development Tools**
 
-### 📦 Stockify
-
-Inventory and Stock Management application.
-
-**Focus:**
-Full-Stack Development
-
-</td>
-</tr>
-</table>
+\<p> \<img src="[https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,postman&theme=dark](https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,postman\&theme=dark)"/> \</p>
 
 ---
 
-## 🎮 My Goals
+## `03 // SELECTED PROJECTS`
 
-- [ ] 🚀 Become a skilled Full-Stack Developer.
-- [ ] 🎮 Learn Game Development.
-- [ ] 🕹️ Explore Unity and Unreal Engine.
-- [ ] 🌍 Join the Gaming Industry.
-- [ ] 💡 Build innovative applications and games.
+\<table> \<tr> \<td width="50%">
 
----
+### 🏨 OAH HOTEL
 
-## 📊 GitHub Analytics
+Hotel Management System
 
-<div align="center">
+- React
+- Laravel
+- MySQL
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=AzOussama&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8" />
+\</td> \<td width="50%">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AzOussama&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8" />
+### 📦 STOCKIFY
 
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=AzOussama&theme=tokyonight&hide_border=true&background=0D1117" />
+Inventory Management
 
-</div>
+- Full-Stack Development
+- Database Management
 
----
-
-## 🐍 Contribution Animation
-
-<div align="center">
-
-<img width="100%" src="https://raw.githubusercontent.com/AzOussama/AzOussama/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
-
-</div>
+\</td>
+\</tr>
+\</table>
 
 ---
 
-## 📫 Connect With Me
+## `04 // GITHUB PERFORMANCE`
 
-<div align="center">
+\<div align="center">
 
-<a href="https://github.com/AzOussama">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=AzOussama&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=22D3EE&icon_color=7C3AED](https://github-readme-stats.vercel.app/api?username=AzOussama\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=050816\&title_color=22D3EE\&icon_color=7C3AED)"/>
 
-</div>
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=AzOussama&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=22D3EE](https://github-readme-stats.vercel.app/api/top-langs/?username=AzOussama\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=050816\&title_color=22D3EE)"/>
+
+\<img width="90%" src="[https://github-readme-streak-stats.herokuapp.com/?user=AzOussama&theme=tokyonight&hide_border=true&background=050816&ring=22D3EE&fire=7C3AED](https://github-readme-streak-stats.herokuapp.com/?user=AzOussama\&theme=tokyonight\&hide_border=true\&background=050816\&ring=22D3EE\&fire=7C3AED)"/>
+
+\</div>
 
 ---
 
-<div align="center">
+## `05 // NEXT LEVEL`
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:1D4ED8,100:020617&height=120&section=footer&animation=fadeIn" />
+- [ ] Master Full-Stack Development.
+- [ ] Build more real-world applications.
+- [ ] Explore Unity and Unreal Engine.
+- [ ] Develop my first original game.
+- [ ] Enter the Gaming Industry.
 
-### 💙 Building today. Creating worlds tomorrow. 🎮
+---
 
-</div>
+## `06 // CONNECT`
+
+\<div align="center">
+
+\<a href="[https://github.com/AzOussama](https://github.com/AzOussama)">
+\<img src="[https://img.shields.io/badge/GITHUB-AzOussama-050816?style=for-the-badge&logo=github&logoColor=22D3EE](https://img.shields.io/badge/GITHUB-AzOussama-050816?style=for-the-badge\&logo=github\&logoColor=22D3EE)"/>
+\</a>
+
+\</div>
+
+---
+
+\<div align="center">
+
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=130&color=0:06B6D4,50:312E81,100:050816&section=footer](https://capsule-render.vercel.app/api?type=waving\&height=130\&color=0:06B6D4,50:312E81,100:050816\&section=footer)"/>
+
+### `DREAM. CODE. CREATE. REPEAT.`
+
+**🎮 Building digital experiences. One line at a time.**
+
+\</div>
